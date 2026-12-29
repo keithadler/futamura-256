@@ -1,0 +1,12 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 answer_key.py | diff - data/minimum.csv
+      - run: python3 crosscheck.py
+      - run: for f in submissions/*.txt; do echo "$f"; python3 score.py "$f" || exit 1; done

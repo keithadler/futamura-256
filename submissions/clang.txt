@@ -1,0 +1,3114 @@
+rule 0
+return 0
+
+rule 1
+t3 = or c l
+t4 = or t3 r
+t5 = not t4
+return t5
+
+rule 2
+t3 = or c l
+t4 = not t3
+t5 = and r t4
+return t5
+
+rule 3
+t3 = or c l
+t4 = not t3
+return t4
+
+rule 4
+t3 = or r l
+t4 = not t3
+t5 = and c t4
+return t5
+
+rule 5
+t3 = or r l
+t4 = not t3
+return t4
+
+rule 6
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+return t5
+
+rule 7
+t3 = and c r
+t4 = or t3 l
+t5 = not t4
+return t5
+
+rule 8
+t3 = not l
+t4 = and c t3
+t5 = and t4 r
+return t5
+
+rule 9
+t3 = xor c r
+t4 = or t3 l
+t5 = not t4
+return t5
+
+rule 10
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or t5 t8
+return t9
+
+rule 11
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 12
+t3 = not l
+t4 = and c t3
+return t4
+
+rule 13
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not l
+t7 = and c t6
+t8 = or t7 t5
+return t8
+
+rule 14
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = xor r c
+t7 = and t6 t3
+t8 = or t5 t7
+return t8
+
+rule 15
+t3 = not l
+t4 = and c t3
+t5 = and t4 r
+t6 = and c r
+t7 = not t6
+t8 = and t7 t3
+t9 = or t5 t8
+return t9
+
+rule 16
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+return t5
+
+rule 17
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 18
+t3 = xor r l
+t4 = not c
+t5 = and t3 t4
+return t5
+
+rule 19
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 20
+t3 = xor c l
+t4 = not r
+t5 = and t3 t4
+return t5
+
+rule 21
+t3 = and c l
+t4 = or t3 r
+t5 = not t4
+return t5
+
+rule 22
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = xor r c
+t7 = not l
+t8 = and t6 t7
+t9 = or t5 t8
+return t9
+
+rule 23
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = and c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 24
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or t5 t8
+return t9
+
+rule 25
+t3 = xor c r
+t4 = or t3 l
+t5 = or r c
+t6 = and t5 t4
+t7 = not t6
+return t7
+
+rule 26
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 27
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 28
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and c t6
+t8 = or t5 t7
+return t8
+
+rule 29
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and c t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t5 t11
+return t12
+
+rule 30
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = xor r c
+t10 = and t9 t6
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 31
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = and c t6
+t8 = or l c
+t9 = not t8
+t10 = and r t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t5 t15
+return t16
+
+rule 32
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+return t5
+
+rule 33
+t3 = xor r l
+t4 = or t3 c
+t5 = not t4
+return t5
+
+rule 34
+t3 = not c
+t4 = and r t3
+return t4
+
+rule 35
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not c
+t7 = and r t6
+t8 = or t7 t5
+return t8
+
+rule 36
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r l
+t7 = not t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 37
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r l
+t7 = not t6
+t8 = or t5 t7
+return t8
+
+rule 38
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r c
+t7 = not l
+t8 = and t6 t7
+t9 = or t5 t8
+return t9
+
+rule 39
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = and c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 40
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or t5 t8
+return t9
+
+rule 41
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 42
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = not c
+t7 = and r t6
+t8 = or t5 t7
+return t8
+
+rule 43
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 44
+t3 = not c
+t4 = and r t3
+t5 = and t4 l
+t6 = not l
+t7 = and c t6
+t8 = or t5 t7
+return t8
+
+rule 45
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and c t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t5 t11
+return t12
+
+rule 46
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = xor r c
+t10 = and t9 t6
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 47
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and c t6
+t8 = or l c
+t9 = not t8
+t10 = and r t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t5 t15
+return t16
+
+rule 48
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or t5 t8
+return t9
+
+rule 49
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 50
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r l
+t7 = and t6 t3
+t8 = or t5 t7
+return t8
+
+rule 51
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 52
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor c l
+t7 = not r
+t8 = and t6 t7
+t9 = or t5 t8
+return t9
+
+rule 53
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = and c l
+t7 = or t6 r
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 54
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = xor r c
+t10 = not l
+t11 = and t9 t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 55
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = and c r
+t10 = or t9 l
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 56
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 57
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = xor c r
+t8 = or t7 l
+t9 = and t6 t8
+t10 = not t9
+t11 = or t5 t10
+return t11
+
+rule 58
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 59
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or r l
+t16 = or t15 c
+t17 = not t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+return t21
+
+rule 60
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 61
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 62
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = xor r c
+t13 = and t12 t9
+t14 = or t11 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 63
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t8 t18
+t20 = or t5 t19
+return t20
+
+rule 64
+t3 = and c l
+t4 = not r
+t5 = and t3 t4
+return t5
+
+rule 65
+t3 = xor c l
+t4 = or t3 r
+t5 = not t4
+return t5
+
+rule 66
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or t5 t8
+return t9
+
+rule 67
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 68
+t3 = not r
+t4 = and c t3
+return t4
+
+rule 69
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not r
+t7 = and c t6
+t8 = or t7 t5
+return t8
+
+rule 70
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = xor r c
+t7 = not l
+t8 = and t6 t7
+t9 = or t5 t8
+return t9
+
+rule 71
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = not r
+t11 = and c t10
+t12 = or t11 t9
+return t12
+
+rule 72
+t3 = xor l r
+t4 = and t3 c
+return t4
+
+rule 73
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = xor c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 74
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = xor r l
+t7 = and t6 c
+t8 = or t7 t5
+return t8
+
+rule 75
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = xor r l
+t11 = and t10 c
+t12 = or t11 t9
+return t12
+
+rule 76
+t3 = and r l
+t4 = not t3
+t5 = and c t4
+return t5
+
+rule 77
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = and r l
+t7 = not t6
+t8 = and c t7
+t9 = or t8 t5
+return t9
+
+rule 78
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+t6 = xor r l
+t7 = and t6 c
+t8 = or t7 t5
+return t8
+
+rule 79
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = and r l
+t11 = not t10
+t12 = and c t11
+t13 = or t12 t9
+return t13
+
+rule 80
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or t5 t8
+return t9
+
+rule 81
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 82
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = xor r l
+t7 = not c
+t8 = and t6 t7
+t9 = or t5 t8
+return t9
+
+rule 83
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 84
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = xor c l
+t7 = and t6 t3
+t8 = or t5 t7
+return t8
+
+rule 85
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = and c l
+t7 = or t6 r
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 86
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = xor r c
+t10 = not l
+t11 = and t9 t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 87
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = and c r
+t10 = or t9 l
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 88
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = xor r l
+t7 = and t6 c
+t8 = or t5 t7
+return t8
+
+rule 89
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = xor c r
+t8 = or t7 l
+t9 = and t6 t8
+t10 = not t9
+t11 = or t5 t10
+return t11
+
+rule 90
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 91
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or r l
+t16 = or t15 c
+t17 = not t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+return t21
+
+rule 92
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = and r l
+t7 = not t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 93
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 94
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = xor r c
+t13 = and t12 t9
+t14 = or t11 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 95
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t8 t18
+t20 = or t5 t19
+return t20
+
+rule 96
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or t5 t8
+return t9
+
+rule 97
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = xor r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+return t9
+
+rule 98
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and r t6
+t8 = or t5 t7
+return t8
+
+rule 99
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and r t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t5 t11
+return t12
+
+rule 100
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not r
+t7 = and c t6
+t8 = or t5 t7
+return t8
+
+rule 101
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r l
+t10 = not t9
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 102
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = xor r c
+t10 = not l
+t11 = and t9 t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 103
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = and c r
+t10 = or t9 l
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 104
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r l
+t7 = and t6 c
+t8 = or t5 t7
+return t8
+
+rule 105
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = xor c r
+t10 = or t9 l
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 106
+t3 = not c
+t4 = and r t3
+t5 = xor r l
+t6 = and t5 c
+t7 = or t6 t4
+return t7
+
+rule 107
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or r l
+t16 = or t15 c
+t17 = not t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+return t21
+
+rule 108
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = and r l
+t7 = not t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 109
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = not l
+t10 = and c t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 110
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = xor r c
+t13 = and t12 t9
+t14 = or t11 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 111
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = not l
+t10 = and c t9
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t8 t18
+t20 = or t5 t19
+return t20
+
+rule 112
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 113
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 114
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = xor r l
+t10 = and t9 t6
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 115
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or r l
+t16 = or t15 c
+t17 = not t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+return t21
+
+rule 116
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = xor c l
+t10 = and t9 t3
+t11 = or t8 t10
+t12 = or t5 t11
+return t12
+
+rule 117
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = and c l
+t10 = or t9 r
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+return t13
+
+rule 118
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = xor r c
+t13 = not l
+t14 = and t12 t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 119
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = and c r
+t13 = or t12 l
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 120
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and r t12
+t14 = and t13 c
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+return t17
+
+rule 121
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = xor c r
+t11 = or t10 l
+t12 = and t9 t11
+t13 = not t12
+t14 = or t8 t13
+t15 = or t5 t14
+return t15
+
+rule 122
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and r t12
+t14 = and t13 c
+t15 = or l c
+t16 = not t15
+t17 = and r t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+return t21
+
+rule 123
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and r t12
+t14 = and t13 c
+t15 = or l c
+t16 = not t15
+t17 = and r t16
+t18 = or r l
+t19 = or t18 c
+t20 = not t19
+t21 = or t17 t20
+t22 = or t14 t21
+t23 = or t11 t22
+t24 = or t8 t23
+t25 = or t5 t24
+return t25
+
+rule 124
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and c t12
+t14 = or t11 t13
+t15 = or t8 t14
+t16 = or t5 t15
+return t16
+
+rule 125
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and c t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t11 t17
+t19 = or t8 t18
+t20 = or t5 t19
+return t20
+
+rule 126
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and r t12
+t14 = and t13 c
+t15 = xor r c
+t16 = and t15 t12
+t17 = or t14 t16
+t18 = or t11 t17
+t19 = or t8 t18
+t20 = or t5 t19
+return t20
+
+rule 127
+t3 = not r
+t4 = and l t3
+t5 = and t4 c
+t6 = not c
+t7 = and l t6
+t8 = and t7 r
+t9 = or r c
+t10 = not t9
+t11 = and l t10
+t12 = not l
+t13 = and c t12
+t14 = or l c
+t15 = not t14
+t16 = and r t15
+t17 = or r l
+t18 = or t17 c
+t19 = not t18
+t20 = or t16 t19
+t21 = or t13 t20
+t22 = or t11 t21
+t23 = or t8 t22
+t24 = or t5 t23
+return t24
+
+rule 128
+t3 = and c l
+t4 = and t3 r
+return t4
+
+rule 129
+t3 = and r l
+t4 = and t3 c
+t5 = or r l
+t6 = or t5 c
+t7 = not t6
+t8 = or t4 t7
+return t8
+
+rule 130
+t3 = and r l
+t4 = and t3 c
+t5 = or l c
+t6 = not t5
+t7 = and r t6
+t8 = or t4 t7
+return t8
+
+rule 131
+t3 = and r l
+t4 = and t3 c
+t5 = or l c
+t6 = not t5
+t7 = and r t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 132
+t3 = xor r l
+t4 = not t3
+t5 = and c t4
+return t5
+
+rule 133
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = xor r l
+t7 = not t6
+t8 = and c t7
+t9 = or t8 t5
+return t9
+
+rule 134
+t3 = and r l
+t4 = and t3 c
+t5 = xor r c
+t6 = not l
+t7 = and t5 t6
+t8 = or t4 t7
+return t8
+
+rule 135
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = xor r l
+t11 = not t10
+t12 = and c t11
+t13 = or t12 t9
+return t13
+
+rule 136
+t3 = and r c
+return t3
+
+rule 137
+t3 = and r l
+t4 = and t3 c
+t5 = xor c r
+t6 = or t5 l
+t7 = not t6
+t8 = or t4 t7
+return t8
+
+rule 138
+t3 = not l
+t4 = or c t3
+t5 = and r t4
+return t5
+
+rule 139
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not l
+t7 = or c t6
+t8 = and r t7
+t9 = or t8 t5
+return t9
+
+rule 140
+t3 = not l
+t4 = or r t3
+t5 = and t4 c
+return t5
+
+rule 141
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not l
+t7 = or r t6
+t8 = and c t7
+t9 = or t8 t5
+return t9
+
+rule 142
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+t6 = and r c
+t7 = or t6 t5
+return t7
+
+rule 143
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = not l
+t11 = or r t10
+t12 = and c t11
+t13 = or t12 t9
+return t13
+
+rule 144
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = or t4 t7
+return t8
+
+rule 145
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 146
+t3 = and r l
+t4 = and t3 c
+t5 = xor r l
+t6 = not c
+t7 = and t5 t6
+t8 = or t4 t7
+return t8
+
+rule 147
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = or l c
+t9 = not t8
+t10 = and r t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 148
+t3 = and r l
+t4 = and t3 c
+t5 = xor c l
+t6 = not r
+t7 = and t5 t6
+t8 = or t4 t7
+return t8
+
+rule 149
+t3 = and r l
+t4 = and t3 c
+t5 = and c l
+t6 = or t5 r
+t7 = not t6
+t8 = or t4 t7
+return t8
+
+rule 150
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = xor r c
+t9 = not l
+t10 = and t8 t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 151
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = and c r
+t9 = or t8 l
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 152
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = and r c
+t7 = or t5 t6
+return t7
+
+rule 153
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = xor c r
+t7 = or t6 l
+t8 = and t5 t7
+t9 = not t8
+t10 = or t4 t9
+return t10
+
+rule 154
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = not l
+t9 = and r t8
+t10 = and t9 c
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 155
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = not l
+t9 = and r t8
+t10 = and t9 c
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t7 t18
+t20 = or t4 t19
+return t20
+
+rule 156
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = not l
+t7 = or r t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 157
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = not l
+t9 = and c t8
+t10 = or r l
+t11 = or t10 c
+t12 = not t11
+t13 = or t9 t12
+t14 = or t7 t13
+t15 = or t4 t14
+return t15
+
+rule 158
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = not l
+t9 = and r t8
+t10 = and t9 c
+t11 = xor r c
+t12 = and t11 t8
+t13 = or t10 t12
+t14 = or t7 t13
+t15 = or t4 t14
+return t15
+
+rule 159
+t3 = and r l
+t4 = and t3 c
+t5 = or r c
+t6 = not t5
+t7 = and l t6
+t8 = not l
+t9 = and c t8
+t10 = or l c
+t11 = not t10
+t12 = and r t11
+t13 = or r l
+t14 = or t13 c
+t15 = not t14
+t16 = or t12 t15
+t17 = or t9 t16
+t18 = or t7 t17
+t19 = or t4 t18
+return t19
+
+rule 160
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or t4 t7
+return t8
+
+rule 161
+t3 = and r l
+t4 = and t3 c
+t5 = xor r l
+t6 = or t5 c
+t7 = not t6
+t8 = or t4 t7
+return t8
+
+rule 162
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and r t5
+t7 = or t4 t6
+return t7
+
+rule 163
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and r t5
+t7 = or r l
+t8 = or t7 c
+t9 = not t8
+t10 = or t6 t9
+t11 = or t4 t10
+return t11
+
+rule 164
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r l
+t7 = not t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 165
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r l
+t9 = not t8
+t10 = or t7 t9
+t11 = or t4 t10
+return t11
+
+rule 166
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = xor r c
+t9 = not l
+t10 = and t8 t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 167
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = and c r
+t9 = or t8 l
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 168
+t3 = or l c
+t4 = and t3 r
+return t4
+
+rule 169
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = xor c r
+t9 = or t8 l
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 170
+return r
+
+rule 171
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = not l
+t9 = and r t8
+t10 = and t9 c
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t7 t18
+t20 = or t4 t19
+return t20
+
+rule 172
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = or r t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 173
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = not l
+t9 = and c t8
+t10 = or r l
+t11 = or t10 c
+t12 = not t11
+t13 = or t9 t12
+t14 = or t7 t13
+t15 = or t4 t14
+return t15
+
+rule 174
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = not l
+t9 = and r t8
+t10 = and t9 c
+t11 = xor r c
+t12 = and t11 t8
+t13 = or t10 t12
+t14 = or t7 t13
+t15 = or t4 t14
+return t15
+
+rule 175
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = not l
+t9 = and c t8
+t10 = or l c
+t11 = not t10
+t12 = and r t11
+t13 = or r l
+t14 = or t13 c
+t15 = not t14
+t16 = or t12 t15
+t17 = or t9 t16
+t18 = or t7 t17
+t19 = or t4 t18
+return t19
+
+rule 176
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 177
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 178
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = xor r l
+t9 = and t8 t5
+t10 = or t7 t9
+t11 = or t4 t10
+return t11
+
+rule 179
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = or l c
+t12 = not t11
+t13 = and r t12
+t14 = or r l
+t15 = or t14 c
+t16 = not t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t7 t18
+t20 = or t4 t19
+return t20
+
+rule 180
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = xor c l
+t9 = not r
+t10 = and t8 t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 181
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = and c l
+t9 = or t8 r
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+return t12
+
+rule 182
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = xor r c
+t12 = not l
+t13 = and t11 t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 183
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = and c r
+t12 = or t11 l
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 184
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and r t11
+t13 = and t12 c
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t4 t15
+return t16
+
+rule 185
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = xor c r
+t10 = or t9 l
+t11 = and t8 t10
+t12 = not t11
+t13 = or t7 t12
+t14 = or t4 t13
+return t14
+
+rule 186
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and r t11
+t13 = and t12 c
+t14 = or l c
+t15 = not t14
+t16 = and r t15
+t17 = or t13 t16
+t18 = or t10 t17
+t19 = or t7 t18
+t20 = or t4 t19
+return t20
+
+rule 187
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and r t11
+t13 = and t12 c
+t14 = or l c
+t15 = not t14
+t16 = and r t15
+t17 = or r l
+t18 = or t17 c
+t19 = not t18
+t20 = or t16 t19
+t21 = or t13 t20
+t22 = or t10 t21
+t23 = or t7 t22
+t24 = or t4 t23
+return t24
+
+rule 188
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and c t11
+t13 = or t10 t12
+t14 = or t7 t13
+t15 = or t4 t14
+return t15
+
+rule 189
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and c t11
+t13 = or r l
+t14 = or t13 c
+t15 = not t14
+t16 = or t12 t15
+t17 = or t10 t16
+t18 = or t7 t17
+t19 = or t4 t18
+return t19
+
+rule 190
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and r t11
+t13 = and t12 c
+t14 = xor r c
+t15 = and t14 t11
+t16 = or t13 t15
+t17 = or t10 t16
+t18 = or t7 t17
+t19 = or t4 t18
+return t19
+
+rule 191
+t3 = and r l
+t4 = and t3 c
+t5 = not c
+t6 = and l t5
+t7 = and t6 r
+t8 = or r c
+t9 = not t8
+t10 = and l t9
+t11 = not l
+t12 = and c t11
+t13 = or l c
+t14 = not t13
+t15 = and r t14
+t16 = or r l
+t17 = or t16 c
+t18 = not t17
+t19 = or t15 t18
+t20 = or t12 t19
+t21 = or t10 t20
+t22 = or t7 t21
+t23 = or t4 t22
+return t23
+
+rule 192
+t3 = and l c
+return t3
+
+rule 193
+t3 = and r l
+t4 = and t3 c
+t5 = xor c l
+t6 = or t5 r
+t7 = not t6
+t8 = or t4 t7
+return t8
+
+rule 194
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 195
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 196
+t3 = not r
+t4 = or l t3
+t5 = and t4 c
+return t5
+
+rule 197
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not r
+t7 = or l t6
+t8 = and c t7
+t9 = or t8 t5
+return t9
+
+rule 198
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 199
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = not r
+t11 = or l t10
+t12 = and c t11
+t13 = or t12 t9
+return t13
+
+rule 200
+t3 = or l r
+t4 = and t3 c
+return t4
+
+rule 201
+t3 = xor c r
+t4 = or t3 l
+t5 = not t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 202
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = and t6 c
+t8 = or t7 t5
+return t8
+
+rule 203
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = and t6 c
+t11 = or t10 t9
+return t11
+
+rule 204
+return c
+
+rule 205
+t3 = or r l
+t4 = not t3
+t5 = or c t4
+return t5
+
+rule 206
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+t6 = or r l
+t7 = and t6 c
+t8 = or t7 t5
+return t8
+
+rule 207
+t3 = not l
+t4 = or c t3
+return t4
+
+rule 208
+t3 = not r
+t4 = or c t3
+t5 = and l t4
+return t5
+
+rule 209
+t3 = or r l
+t4 = or t3 c
+t5 = not t4
+t6 = not r
+t7 = or c t6
+t8 = and l t7
+t9 = or t8 t5
+return t9
+
+rule 210
+t3 = xor r l
+t4 = not c
+t5 = and t3 t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 211
+t3 = or l c
+t4 = not t3
+t5 = and r t4
+t6 = or r l
+t7 = or t6 c
+t8 = not t7
+t9 = or t5 t8
+t10 = not r
+t11 = or c t10
+t12 = and l t11
+t13 = or t12 t9
+return t13
+
+rule 212
+t3 = xor c l
+t4 = not r
+t5 = and t3 t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 213
+t3 = or r l
+t4 = not t3
+t5 = not r
+t6 = or c t5
+t7 = and l t6
+t8 = or t7 t4
+return t8
+
+rule 214
+t3 = xor r c
+t4 = not l
+t5 = and t3 t4
+t6 = not r
+t7 = or c t6
+t8 = and l t7
+t9 = or t8 t5
+return t9
+
+rule 215
+t3 = and c r
+t4 = or t3 l
+t5 = not t4
+t6 = not r
+t7 = or c t6
+t8 = and l t7
+t9 = or t8 t5
+return t9
+
+rule 216
+t3 = or r c
+t4 = not t3
+t5 = and l t4
+t6 = or r l
+t7 = and t6 c
+t8 = or t5 t7
+return t8
+
+rule 217
+t3 = or r c
+t4 = xor c r
+t5 = or t4 l
+t6 = and t3 t5
+t7 = not t6
+t8 = and l c
+t9 = or t8 t7
+return t9
+
+rule 218
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or t5 t8
+t10 = not r
+t11 = or c t10
+t12 = and l t11
+t13 = or t12 t9
+return t13
+
+rule 219
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = or l c
+t7 = not t6
+t8 = and r t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+t14 = not r
+t15 = or c t14
+t16 = and l t15
+t17 = or t16 t13
+return t17
+
+rule 220
+t3 = not r
+t4 = and l t3
+t5 = or t4 c
+return t5
+
+rule 221
+t3 = not l
+t4 = and c t3
+t5 = or r l
+t6 = or t5 c
+t7 = not t6
+t8 = or t4 t7
+t9 = not r
+t10 = or c t9
+t11 = and l t10
+t12 = or t11 t8
+return t12
+
+rule 222
+t3 = not l
+t4 = and r t3
+t5 = and t4 c
+t6 = xor r c
+t7 = and t6 t3
+t8 = or t5 t7
+t9 = not r
+t10 = or c t9
+t11 = and l t10
+t12 = or t11 t8
+return t12
+
+rule 223
+t3 = not l
+t4 = and c t3
+t5 = or l c
+t6 = not t5
+t7 = and r t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t4 t11
+t13 = not r
+t14 = or c t13
+t15 = and l t14
+t16 = or t15 t12
+return t16
+
+rule 224
+t3 = or c r
+t4 = and l t3
+return t4
+
+rule 225
+t3 = xor r l
+t4 = or t3 c
+t5 = not t4
+t6 = and l c
+t7 = or t6 t5
+return t7
+
+rule 226
+t3 = not c
+t4 = and r t3
+t5 = and l c
+t6 = or t5 t4
+return t6
+
+rule 227
+t3 = not c
+t4 = and r t3
+t5 = or r l
+t6 = or t5 c
+t7 = not t6
+t8 = or t4 t7
+t9 = and l c
+t10 = or t9 t8
+return t10
+
+rule 228
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not r
+t7 = or l t6
+t8 = and c t7
+t9 = or t5 t8
+return t9
+
+rule 229
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r l
+t7 = not t6
+t8 = or t5 t7
+t9 = and l c
+t10 = or t9 t8
+return t10
+
+rule 230
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r c
+t7 = not l
+t8 = and t6 t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 231
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = and c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 232
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r l
+t7 = and t6 c
+t8 = or t5 t7
+return t8
+
+rule 233
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor c r
+t7 = or t6 l
+t8 = not t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 234
+t3 = not c
+t4 = and r t3
+t5 = or r l
+t6 = and t5 c
+t7 = or t6 t4
+return t7
+
+rule 235
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+t18 = and l c
+t19 = or t18 t17
+return t19
+
+rule 236
+t3 = and l r
+t4 = or t3 c
+return t4
+
+rule 237
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and c t6
+t8 = or r l
+t9 = or t8 c
+t10 = not t9
+t11 = or t7 t10
+t12 = or t5 t11
+t13 = and l c
+t14 = or t13 t12
+return t14
+
+rule 238
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and r t6
+t8 = and t7 c
+t9 = xor r c
+t10 = and t9 t6
+t11 = or t8 t10
+t12 = or t5 t11
+t13 = and l c
+t14 = or t13 t12
+return t14
+
+rule 239
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not l
+t7 = and c t6
+t8 = or l c
+t9 = not t8
+t10 = and r t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t7 t14
+t16 = or t5 t15
+t17 = and l c
+t18 = or t17 t16
+return t18
+
+rule 240
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = not r
+t7 = or c t6
+t8 = and l t7
+t9 = or t5 t8
+return t9
+
+rule 241
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or r l
+t10 = or t9 c
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+t14 = and l c
+t15 = or t14 t13
+return t15
+
+rule 242
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor r l
+t7 = and t6 t3
+t8 = or t5 t7
+t9 = and l c
+t10 = or t9 t8
+return t10
+
+rule 243
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = or l c
+t10 = not t9
+t11 = and r t10
+t12 = or r l
+t13 = or t12 c
+t14 = not t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+t18 = and l c
+t19 = or t18 t17
+return t19
+
+rule 244
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = xor c l
+t7 = not r
+t8 = and t6 t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 245
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = and c l
+t7 = or t6 r
+t8 = not t7
+t9 = or t5 t8
+t10 = and l c
+t11 = or t10 t9
+return t11
+
+rule 246
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = xor r c
+t10 = not l
+t11 = and t9 t10
+t12 = or t8 t11
+t13 = or t5 t12
+t14 = and l c
+t15 = or t14 t13
+return t15
+
+rule 247
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = and c r
+t10 = or t9 l
+t11 = not t10
+t12 = or t8 t11
+t13 = or t5 t12
+t14 = and l c
+t15 = or t14 t13
+return t15
+
+rule 248
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or t8 t11
+t13 = or t5 t12
+t14 = and l c
+t15 = or t14 t13
+return t15
+
+rule 249
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = xor c r
+t8 = or t7 l
+t9 = and t6 t8
+t10 = not t9
+t11 = or t5 t10
+t12 = and l c
+t13 = or t12 t11
+return t13
+
+rule 250
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or t11 t14
+t16 = or t8 t15
+t17 = or t5 t16
+t18 = and l c
+t19 = or t18 t17
+return t19
+
+rule 251
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = or l c
+t13 = not t12
+t14 = and r t13
+t15 = or r l
+t16 = or t15 c
+t17 = not t16
+t18 = or t14 t17
+t19 = or t11 t18
+t20 = or t8 t19
+t21 = or t5 t20
+t22 = and l c
+t23 = or t22 t21
+return t23
+
+rule 252
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or t8 t10
+t12 = or t5 t11
+t13 = and l c
+t14 = or t13 t12
+return t14
+
+rule 253
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and c t9
+t11 = or r l
+t12 = or t11 c
+t13 = not t12
+t14 = or t10 t13
+t15 = or t8 t14
+t16 = or t5 t15
+t17 = and l c
+t18 = or t17 t16
+return t18
+
+rule 254
+t3 = not c
+t4 = and l t3
+t5 = and t4 r
+t6 = or r c
+t7 = not t6
+t8 = and l t7
+t9 = not l
+t10 = and r t9
+t11 = and t10 c
+t12 = xor r c
+t13 = and t12 t9
+t14 = or t11 t13
+t15 = or t8 t14
+t16 = or t5 t15
+t17 = and l c
+t18 = or t17 t16
+return t18
+
+rule 255
+t3 = and r l
+t4 = and c l
+t5 = and r t4
+t6 = not t5
+t7 = and t3 c
+t8 = or t7 t6
+return t8
+
