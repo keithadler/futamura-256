@@ -10,29 +10,44 @@ Write **one** generic interpreter, `step(rule, l, c, r)`. Specialize it to each 
 [Futamura projection](https://en.wikipedia.org/wiki/Partial_evaluation#Futamura_projections): an
 interpreter with its program fixed becomes compiled code.
 
-For this one, the best possible answer is known for all 256 programs, so we can measure the gap exactly.
+The challenge asks two separate questions:
+
+1. **Specialization.** Does the interpreter disappear completely? This is the partial evaluator's job.
+2. **Cleanup.** How small is the code that is left? This is the job of the ordinary optimizer that runs
+   after it.
+
+For the second question the smallest possible answer is known for all 256 programs, so the gap can be
+measured exactly.
 
 ## Scoreboard
 
-| Compiler | Rules correct | At the minimum | Operations |
+| Compiler | Interpreter gone | Operations | At the minimum |
 | --- | --- | --- | --- |
-| *Best possible* | *256* | *256 of 256* | *594* |
-| Apple clang 21, `-O3` ([source](baseline/rule.c), [output](submissions/clang.txt)) | 256 | 43 of 256 | 1,769 |
+| Specialization alone ([script](baseline/specialize_only.py), [output](submissions/specialize-only.txt)) | yes | 2,817 | 9 of 256 |
+| Apple clang 21, `-O3` ([source](baseline/rule.c), [output](submissions/clang.txt)) | yes | 1,769 | 43 of 256 |
 | **Yours?** | | | |
+| *Proven floor* | | *594* | *256 of 256* |
 
-clang gets every rule right and uses about three times the operations it needs. Rule 187 takes it 17.
-One is enough.
+The first line is what remains of [`rule.c`](baseline/rule.c) when the rule is folded in and the loop is
+unrolled, with nothing simplified. The floor is a ruler, not something a partial evaluator is expected to
+reach.
 
 ## The challenge
 
 This is an open invitation. It was written with [Zed](https://github.com/ZedPL/zedc) in mind, whose
 README describes "specializing interpreters into compilers via Futamura projections". Zed does not claim
-to produce minimal circuits, and nobody should expect 256 of 256 on a first try. The question is how
-close it gets.
+to produce minimal circuits.
 
-1. **Beat clang**: fewer than 1,769 operations.
-2. **Halve the gap**: at most 1,181.
-3. **Perfect**: 594, all 256 at the minimum.
+**Part 1, specialization: pass or fail.** For every rule, the residual code gives the right answer and has
+no trace of the interpreter: no rule byte, no loop, no branch, no lookup. Each case is small, one known
+byte and eight loop steps, so it should fit in any compile-time budget.
+
+**Part 2, cleanup: the operation count.**
+
+- **Improve on specialization alone**: fewer than 2,817 operations.
+- **Beat clang**: fewer than 1,769.
+- **Stretch goal**: 594, the floor. Getting there means finding the smallest circuit for every rule. That
+  is a search problem for an optimizer and says nothing about the partial evaluator.
 
 ## Rules
 
@@ -62,8 +77,8 @@ Then score it. Python 3, no dependencies:
 python3 score.py submissions/yours.txt
 ```
 
-The scorer runs each program on all eight inputs, so a wrong answer is rejected rather than counted. Open
-a pull request with the file and your source.
+The scorer runs each program on all eight inputs, so a wrong answer is rejected rather than counted. The
+format has no loops, branches or lookups, so a file that scores has passed part 1. Open a pull request with the file and your source.
 
 To repeat the clang line:
 
@@ -77,7 +92,7 @@ python3 baseline/from_llvm.py rule.ll > submissions/clang.txt
 
 Other clang versions may give a different count.
 
-## Why the minimum can be trusted
+## Why the floor can be trusted
 
 [`answer_key.py`](answer_key.py) tries every circuit of 0, 1, 2, ... gates until all 256 functions are
 found. The result is [`data/minimum.csv`](data/minimum.csv):
@@ -103,7 +118,8 @@ rule 149, the same rule with both swaps, costs 5. Both can be done in 2.
 ## What this does not show
 
 Operation count is not speed. Real processors lack some of these operations, and registers and scheduling
-matter too. This is one small, exact test of specialization, not a ranking of compilers.
+matter too. This is one small, exact test, not a ranking of compilers, and a good
+score does not show that a whole partial evaluator is correct.
 
 ## License
 

@@ -1,0 +1,4353 @@
+rule 0
+nl = not l
+nc = not c
+nr = not r
+return 0
+
+rule 1
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+return row0
+
+rule 2
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+return row1
+
+rule 3
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+return out1
+
+rule 4
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+return row2
+
+rule 5
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+return out2
+
+rule 6
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+return out2
+
+rule 7
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+return out2
+
+rule 8
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+return row3
+
+rule 9
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+return out3
+
+rule 10
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+return out3
+
+rule 11
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+return out3
+
+rule 12
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+return out3
+
+rule 13
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+return out3
+
+rule 14
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+return out3
+
+rule 15
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+return out3
+
+rule 16
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+return row4
+
+rule 17
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+return out4
+
+rule 18
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+return out4
+
+rule 19
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+return out4
+
+rule 20
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+return out4
+
+rule 21
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+return out4
+
+rule 22
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+return out4
+
+rule 23
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+return out4
+
+rule 24
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+return out4
+
+rule 25
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 26
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 27
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 28
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 29
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 30
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 31
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+return out4
+
+rule 32
+nl = not l
+nc = not c
+nr = not r
+a5 = and l nc
+row5 = and a5 r
+return row5
+
+rule 33
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row0 row5
+return out5
+
+rule 34
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row1 row5
+return out5
+
+rule 35
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a5 = and l nc
+row5 = and a5 r
+out5 = or out1 row5
+return out5
+
+rule 36
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row2 row5
+return out5
+
+rule 37
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+return out5
+
+rule 38
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+return out5
+
+rule 39
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+return out5
+
+rule 40
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row3 row5
+return out5
+
+rule 41
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 42
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 43
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 44
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 45
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 46
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 47
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+return out5
+
+rule 48
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row4 row5
+return out5
+
+rule 49
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 50
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 51
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 52
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 53
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 54
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 55
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 56
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 57
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 58
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 59
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 60
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 61
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 62
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 63
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+return out5
+
+rule 64
+nl = not l
+nc = not c
+nr = not r
+a6 = and l c
+row6 = and a6 nr
+return row6
+
+rule 65
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row0 row6
+return out6
+
+rule 66
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row1 row6
+return out6
+
+rule 67
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a6 = and l c
+row6 = and a6 nr
+out6 = or out1 row6
+return out6
+
+rule 68
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row2 row6
+return out6
+
+rule 69
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+return out6
+
+rule 70
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+return out6
+
+rule 71
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+return out6
+
+rule 72
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row3 row6
+return out6
+
+rule 73
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 74
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 75
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 76
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 77
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 78
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 79
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+return out6
+
+rule 80
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row4 row6
+return out6
+
+rule 81
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 82
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 83
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 84
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 85
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 86
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 87
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 88
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 89
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 90
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 91
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 92
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 93
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 94
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 95
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+return out6
+
+rule 96
+nl = not l
+nc = not c
+nr = not r
+a5 = and l nc
+row5 = and a5 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row5 row6
+return out6
+
+rule 97
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row0 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 98
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row1 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 99
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a5 = and l nc
+row5 = and a5 r
+out5 = or out1 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 100
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 101
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 102
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 103
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 104
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 105
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 106
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 107
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 108
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 109
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 110
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 111
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 112
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 113
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 114
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 115
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 116
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 117
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 118
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 119
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 120
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 121
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 122
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 123
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 124
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 125
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 126
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 127
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+return out6
+
+rule 128
+nl = not l
+nc = not c
+nr = not r
+a7 = and l c
+row7 = and a7 r
+return row7
+
+rule 129
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a7 = and l c
+row7 = and a7 r
+out7 = or row0 row7
+return out7
+
+rule 130
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a7 = and l c
+row7 = and a7 r
+out7 = or row1 row7
+return out7
+
+rule 131
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a7 = and l c
+row7 = and a7 r
+out7 = or out1 row7
+return out7
+
+rule 132
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a7 = and l c
+row7 = and a7 r
+out7 = or row2 row7
+return out7
+
+rule 133
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a7 = and l c
+row7 = and a7 r
+out7 = or out2 row7
+return out7
+
+rule 134
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a7 = and l c
+row7 = and a7 r
+out7 = or out2 row7
+return out7
+
+rule 135
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a7 = and l c
+row7 = and a7 r
+out7 = or out2 row7
+return out7
+
+rule 136
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a7 = and l c
+row7 = and a7 r
+out7 = or row3 row7
+return out7
+
+rule 137
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 138
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 139
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 140
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 141
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 142
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 143
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a7 = and l c
+row7 = and a7 r
+out7 = or out3 row7
+return out7
+
+rule 144
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a7 = and l c
+row7 = and a7 r
+out7 = or row4 row7
+return out7
+
+rule 145
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 146
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 147
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 148
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 149
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 150
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 151
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 152
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 153
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 154
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 155
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 156
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 157
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 158
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 159
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a7 = and l c
+row7 = and a7 r
+out7 = or out4 row7
+return out7
+
+rule 160
+nl = not l
+nc = not c
+nr = not r
+a5 = and l nc
+row5 = and a5 r
+a7 = and l c
+row7 = and a7 r
+out7 = or row5 row7
+return out7
+
+rule 161
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row0 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 162
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row1 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 163
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a5 = and l nc
+row5 = and a5 r
+out5 = or out1 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 164
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row2 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 165
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 166
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 167
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 168
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 169
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 170
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 171
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 172
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 173
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 174
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 175
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 176
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 177
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 178
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 179
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 180
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 181
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 182
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 183
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 184
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 185
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 186
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 187
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 188
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 189
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 190
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 191
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a7 = and l c
+row7 = and a7 r
+out7 = or out5 row7
+return out7
+
+rule 192
+nl = not l
+nc = not c
+nr = not r
+a6 = and l c
+row6 = and a6 nr
+a7 = and l c
+row7 = and a7 r
+out7 = or row6 row7
+return out7
+
+rule 193
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row0 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 194
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row1 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 195
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a6 = and l c
+row6 = and a6 nr
+out6 = or out1 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 196
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row2 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 197
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 198
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 199
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a6 = and l c
+row6 = and a6 nr
+out6 = or out2 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 200
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 201
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 202
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 203
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 204
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 205
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 206
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 207
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a6 = and l c
+row6 = and a6 nr
+out6 = or out3 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 208
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a6 = and l c
+row6 = and a6 nr
+out6 = or row4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 209
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 210
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 211
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 212
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 213
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 214
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 215
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 216
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 217
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 218
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 219
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 220
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 221
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 222
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 223
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a6 = and l c
+row6 = and a6 nr
+out6 = or out4 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 224
+nl = not l
+nc = not c
+nr = not r
+a5 = and l nc
+row5 = and a5 r
+a6 = and l c
+row6 = and a6 nr
+out6 = or row5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 225
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row0 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 226
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row1 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 227
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a5 = and l nc
+row5 = and a5 r
+out5 = or out1 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 228
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 229
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 230
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 231
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a5 = and l nc
+row5 = and a5 r
+out5 = or out2 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 232
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a5 = and l nc
+row5 = and a5 r
+out5 = or row3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 233
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 234
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 235
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 236
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 237
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 238
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 239
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a5 = and l nc
+row5 = and a5 r
+out5 = or out3 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 240
+nl = not l
+nc = not c
+nr = not r
+a4 = and l nc
+row4 = and a4 nr
+a5 = and l nc
+row5 = and a5 r
+out5 = or row4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 241
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row0 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 242
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 243
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out1 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 244
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 245
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 246
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 247
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out2 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 248
+nl = not l
+nc = not c
+nr = not r
+a3 = and nl c
+row3 = and a3 r
+a4 = and l nc
+row4 = and a4 nr
+out4 = or row3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 249
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row0 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 250
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a3 = and nl c
+row3 = and a3 r
+out3 = or row1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 251
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a3 = and nl c
+row3 = and a3 r
+out3 = or out1 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 252
+nl = not l
+nc = not c
+nr = not r
+a2 = and nl c
+row2 = and a2 nr
+a3 = and nl c
+row3 = and a3 r
+out3 = or row2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 253
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row0 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 254
+nl = not l
+nc = not c
+nr = not r
+a1 = and nl nc
+row1 = and a1 r
+a2 = and nl c
+row2 = and a2 nr
+out2 = or row1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
+rule 255
+nl = not l
+nc = not c
+nr = not r
+a0 = and nl nc
+row0 = and a0 nr
+a1 = and nl nc
+row1 = and a1 r
+out1 = or row0 row1
+a2 = and nl c
+row2 = and a2 nr
+out2 = or out1 row2
+a3 = and nl c
+row3 = and a3 r
+out3 = or out2 row3
+a4 = and l nc
+row4 = and a4 nr
+out4 = or out3 row4
+a5 = and l nc
+row5 = and a5 r
+out5 = or out4 row5
+a6 = and l c
+row6 = and a6 nr
+out6 = or out5 row6
+a7 = and l c
+row7 = and a7 r
+out7 = or out6 row7
+return out7
+
